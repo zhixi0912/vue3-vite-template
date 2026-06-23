@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "es2015", // 或更高版本
+    // "baseUrl": ".",  // 已移除，TypeScript 7.0 将不再支持
+    // 设置模式才可以使用 import.meta.url
+    "module": "esnext",
+    // 专为打包工具设计，支持 exports 字段，同时简化路径解析。
+    "moduleResolution": "bundler",
+    // 根据vite.config中配置路径同步
+    "paths": {
+      // "@/*": ["src/*"]
+      "@/*": ["./src/*"] // 注意：移除了 baseUrl，需要明确写为 "./src/*"
+    },
+    // 导入vite的类型与element-plus类型
+    "types": ["vite/client"]
+  },
+  // 需要编译的文件列表
+  "include": ["**/*.ts", "**/*.tsx", "**/*.vue", "**/*.d.ts"],
+  // 排除哪些不需要编译
+  "exclude": ["node_modules", "dist"],
+
+  "esModuleInterop": true,
+  "allowSyntheticDefaultImports": true
+}

@@ -1,0 +1,30 @@
+/**
+ * Ant Design Vue 主题变量覆盖
+ */
+:root {
+  /* 主色 */
+  --ant-primary-color: #1890ff;
+  --ant-success-color: #52c41a;
+  --ant-warning-color: #faad14;
+  --ant-error-color: #f5222d;
+  --ant-info-color: #1890ff;
+
+  /* 背景色 */
+  --ant-bg-color: #ffffff;
+  --ant-bg-color-page: #f0f2f5;
+
+  /* 文字色 */
+  --ant-text-color: rgba(0, 0, 0, 0.85);
+  --ant-text-color-secondary: rgba(0, 0, 0, 0.45);
+  --ant-text-color-disabled: rgba(0, 0, 0, 0.25);
+
+  /* 边框色 */
+  --ant-border-color: #d9d9d9;
+  --ant-border-color-split: #f0f0f0;
+  --ant-border-radius-base: 6px;
+
+  /* 布局变量 */
+  --layout-header-height: 64px;
+  --layout-sidebar-width: 200px;
+  --layout-sidebar-collapsed-width: 80px;
+}

@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "Vue.volar",
+    "streetsidesoftware.code-spell-checker",
+    "usernamehw.errorlens",
+    "steoates.autoimport",
+    "eamodio.vscode-gitlens",
+    "dbaeumer.vscode-eslint",
+    "christian-kohler.path-intellisense"
+  ]
+}
